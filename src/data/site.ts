@@ -18,8 +18,8 @@ export const practiceAreas = [
 ];
 
 export const founders = [
-  { slug: "beyzanur-seymen", name: "Beyzanur Seymen" },
-  { slug: "fatmanur-seymen", name: "Fatmanur Seymen" },
+  { slug: "beyzanur-seymen", name: "Beyza Nur Seymen" },
+  { slug: "fatmanur-seymen", name: "Fatma Nur Seymen" },
 ];
 
 export const articles = [

@@ -1,0 +1,3 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = { title: "Gizlilik", description: "Gizlilik sayfası düzenlenebilir taslağı." };
+export default function PrivacyPage(){return <section className="section"><div className="wrap legal-copy"><p className="eyebrow"><span/>YASAL BİLGİLENDİRME</p><h1 className="section-title">Gizlilik Taslağı</h1><p>Bu sayfa, siteye özgü teknik ve operasyonel bilgiler doğrulanarak tamamlanacak bir taslaktır.</p><h2>Çerezler ve teknik kayıtlar</h2><p>Site analitiği, çerezler ve üçüncü taraf hizmetler yapılandırıldığında bu bölüm gerçek kullanıma uygun şekilde güncellenmelidir.</p><p>Yayımlanmadan önce büroya özgü uygulamalar doğrultusunda incelenmelidir.</p></div></section>}

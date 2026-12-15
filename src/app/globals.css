@@ -53,7 +53,7 @@ body{overflow-x:hidden;font-family:Georgia,"Times New Roman",serif}
 .founders-band::before{background:linear-gradient(90deg,rgba(7,26,20,.86),rgba(7,26,20,.45),rgba(7,26,20,.86)),url('/images/colonnade-interior.png') center/cover;opacity:.78}
 .founders-inner{padding:34px 0 44px}
 .founders-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(135px,1.45fr) minmax(0,1fr);align-items:center;gap:0;min-height:220px}
-.justice-image{grid-row:1;grid-column:2;justify-self:center;align-self:end;width:auto;height:210px;max-width:100%;object-fit:contain;mix-blend-mode:lighten}
+.justice-image{grid-row:1;grid-column:2;justify-self:center;align-self:end;width:auto;height:210px;max-width:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 8px 16px rgba(0,0,0,.26))}
 .founder-name{display:grid;justify-items:center;align-content:center;gap:7px;padding:8px 4px;color:var(--gold-light);font-family:var(--serif);font-size:clamp(12px,3.4vw,16px);letter-spacing:.08em;text-align:center;text-transform:uppercase}
 .founder-name small{color:var(--gold-light);font-size:clamp(7px,2vw,9px);letter-spacing:.12em;text-transform:uppercase}
 .founder-name:hover{color:var(--gold-light)}

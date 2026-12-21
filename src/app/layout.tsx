@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { siteAsset } from "@/data/site";
 
 export const metadata: Metadata = {
   title: { default: "Seymen Hukuk Bürosu", template: "%s | Seymen Hukuk Bürosu" },
@@ -10,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="tr"><body><SiteHeader /><main>{children}</main><SiteFooter /></body></html>;
+  return <html lang="tr"><body style={{ "--office-image": `url("${siteAsset("/images/office-reference.png")}")`, "--colonnade-image": `url("${siteAsset("/images/colonnade-interior.png")}")`, "--founders-image": `url("${siteAsset("/images/founders-courthouse-bg.png")}")`, "--justice-image": `url("${siteAsset("/images/lady-justice.png")}")` } as React.CSSProperties}><SiteHeader /><main>{children}</main><SiteFooter /></body></html>;
 }

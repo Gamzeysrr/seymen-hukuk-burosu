@@ -1,16 +1,18 @@
 import type { NextConfig } from "next";
 
 const isGitHubPages = process.env.DEPLOY_TARGET === "github-pages";
+const isCloudflarePages = process.env.DEPLOY_TARGET === "cloudflare-pages";
+const isStaticExport = isGitHubPages || isCloudflarePages;
 
 const nextConfig: NextConfig = {
-  ...(isGitHubPages
+  ...(isStaticExport
     ? {
         output: "export" as const,
         trailingSlash: true,
-        basePath: "/seymen-hukuk-burosu",
+        ...(isGitHubPages ? { basePath: "/seymen-hukuk-burosu" } : {}),
       }
     : {}),
-  images: isGitHubPages
+  images: isStaticExport
     ? { unoptimized: true }
     : { formats: ["image/avif", "image/webp"] },
 };

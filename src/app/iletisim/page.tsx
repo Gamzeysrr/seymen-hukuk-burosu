@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { PhoneCall } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { SectionTitle } from "@/components/section-title";
 import { PageHero } from "@/components/page-hero";
@@ -17,9 +18,9 @@ const contactDetails: [string, ReactNode][] = [
   [
     "Telefon",
     <>
-      <a href="tel:+905061360111">0506 136 01 11</a>
+      <a className="phone-link" href="tel:+905061360111"><PhoneCall size={14} aria-hidden="true" />0506 136 01 11</a>
       <br />
-      <a href="tel:+905064373596">0506 437 35 96</a>
+      <a className="phone-link" href="tel:+905064373596"><PhoneCall size={14} aria-hidden="true" />0506 437 35 96</a>
     </>,
   ],
   ["Çalışma Saatleri", "Hafta içi 09.00–18.00"],
@@ -47,9 +48,18 @@ export default function ContactPage() {
                 </div>
               ))}
             </div>
-            <a className="map-placeholder" href={mapUrl} target="_blank" rel="noreferrer">
-              HARİTADA GÖRÜNTÜLE · ↗
-            </a>
+            <div className="contact-map">
+              <iframe
+                className="contact-map-frame"
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(address)}&output=embed`}
+                title="Seymen Hukuk Bürosu konumu"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+              <a className="contact-map-link" href={mapUrl} target="_blank" rel="noreferrer">
+                Haritada yol tarifi al ↗
+              </a>
+            </div>
           </aside>
           <div className="contact-form-panel">
             <SectionTitle eyebrow="İLETİŞİM FORMU" title="Mesajınızı iletin" />

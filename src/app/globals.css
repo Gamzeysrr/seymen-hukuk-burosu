@@ -126,3 +126,4 @@ body{overflow-x:hidden;font-family:Georgia,"Times New Roman",serif}
 @media(min-width:1024px){.founders-layout{min-height:630px}.justice-image{height:540px}}
 
 
+.contact-detail .phone-link{display:inline-flex;align-items:center;gap:7px;color:var(--green);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}.contact-detail .phone-link svg{flex:none;color:#a77b34}.contact-detail .phone-link:hover{color:#a77b34}.contact-map{position:relative;min-height:220px;overflow:hidden;margin-top:28px;border:1px solid var(--line);background:#e8e4d9}.contact-map-frame{display:block;width:100%;height:220px;border:0;filter:saturate(.78) sepia(.12)}.contact-map-link{position:absolute;right:12px;bottom:12px;padding:10px 14px;border:1px solid var(--gold);background:rgba(13,38,31,.94);color:#f7f1e7;font-family:var(--serif);font-size:13px;text-decoration:none}.contact-map-link:hover{background:var(--green)}

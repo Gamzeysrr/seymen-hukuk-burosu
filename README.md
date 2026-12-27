@@ -14,7 +14,7 @@ Open http://localhost:3000.
 ## Before publishing
 
 - Set `NEXT_PUBLIC_SITE_URL` to the verified site domain so sitemap and robots metadata use the correct host.
-- Replace the sample article copy and dates with reviewed, approved content.
+- Review the FAQ answers in `src/data/faq.ts` whenever the relevant legislation changes.
 - Confirm which practice areas the firm provides before presenting them as services.
 - Add verified founder biographies, contact details, map location, and final KVKK/privacy text.
 - Configure a server-side contact delivery provider and spam protection before treating the contact form as live. The current form displays a clear demo status and does not send messages.

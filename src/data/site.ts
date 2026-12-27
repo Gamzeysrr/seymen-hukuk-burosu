@@ -3,7 +3,7 @@ export const navItems = [
   { href: "/hakkimizda", label: "Hakkımızda" },
   { href: "/calisma-alanlari", label: "Çalışma Alanları" },
   { href: "/ekibimiz", label: "Ekibimiz" },
-  { href: "/makaleler", label: "Makaleler" },
+  { href: "/sikca-sorulan-sorular", label: "Sık Sorulanlar" },
   { href: "/iletisim", label: "İletişim" },
 ];
 
@@ -20,12 +20,6 @@ export const practiceAreas = [
 export const founders = [
   { slug: "beyzanur-seymen", name: "Beyza Nur Seymen" },
   { slug: "fatmanur-seymen", name: "Fatma Nur Seymen" },
-];
-
-export const articles = [
-  { slug: "is-iliskilerinde-temel-ilkeler", category: "İş Hukuku", title: "İş ilişkilerinde temel ilkeler", date: "Tarih eklenecek", read: "5 dk okuma", image: "/images/colonnade-interior.png", imagePosition: "28% 48%", summary: "İş ilişkilerine dair temel kavramları ve değerlendirme başlıklarını ele alan bilgilendirici bir yazı taslağı." },
-  { slug: "ticari-sozlesmelere-genel-bakis", category: "Ticaret Hukuku", title: "Ticari sözleşmelere genel bakış", date: "Tarih eklenecek", read: "6 dk okuma", image: "/images/courthouse-hero.png", imagePosition: "78% 50%", summary: "Ticari sözleşmelerin hazırlanması ve incelenmesinde göz önünde bulundurulabilecek genel başlıklar." },
-  { slug: "gayrimenkul-islemlerinde-dikkat-noktalari", category: "Gayrimenkul Hukuku", title: "Gayrimenkul işlemlerinde dikkat noktaları", date: "Tarih eklenecek", read: "5 dk okuma", image: "/images/colonnade-interior.png", imagePosition: "70% 70%", summary: "Taşınmaz işlemlerinde bilgi ve belge kontrolüne dair genel bir içerik taslağı." },
 ];
 
 export const intro = "Hukuki bilgi, özenli çalışma ve açık iletişim ilkeleriyle; her konuyu kendi koşulları içinde değerlendiriyoruz.";

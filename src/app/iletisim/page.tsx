@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "Seymen Hukuk Bürosu iletişim sayfası.",
 };
 
-const address = "Sakarya Mahallesi, Kıbrıs Şehitleri Caddesi, Çatak İş Merkezi, No: 9, Kat: 1, Daire: 1";
+const address = "Sakarya Mahallesi, Kıbrıs Şehitleri Caddesi, Çatak İş Merkezi, No: 9, Kat: 1, Daire: 1 Osmangazi Bursa";
 const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
 const contactDetails: [string, ReactNode][] = [

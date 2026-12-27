@@ -183,3 +183,11 @@ main:has(.team-contact)+.site-footer{border-top-color:transparent}
 .faq-item p{padding:0 70px 28px 26px;font-size:17px}
 }
 @media(max-width:699px){main:has(.faq-section) .hero-image{object-position:38% center!important}main:has(.faq-section) .page-hero .eyebrow{letter-spacing:.16em}}
+
+/* Çalışma alanı detayları */
+.practice-topics-title{margin:28px 0 0;font-family:var(--serif);font-size:22px;font-weight:400}
+.practice-topics{max-width:590px;margin:12px 0 0;padding:0;list-style:none}
+.practice-topics li{position:relative;padding:11px 0 11px 24px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:17px;line-height:1.45}
+.practice-topics li::before{content:"";position:absolute;left:3px;top:20px;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.editorial-copy .practice-note{margin:22px 0 26px;font-size:14px;font-style:italic}
+.editorial-copy .practice-intro{margin:18px 0 0}

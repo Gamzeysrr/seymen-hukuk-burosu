@@ -13,7 +13,7 @@ const profiles: Record<string, { photo: string; background: string; position: st
     background: "/images/colonnade-interior.png",
     position: "50% 42%",
     bio: [
-      "Ankara’da doğdu. Lise öğrenimini Hazım Kulak Anadolu Lisesi’nde tamamladıktan sonra Eskişehir’deki Anadolu Üniversitesi Hukuk Fakültesi’nden mezun oldu. 2026 yılında Bursa Barosu’na kayıtlı olarak avukatlık mesleğine başladı.",
+      "Lise öğrenimini Hazım Kulak Anadolu Lisesi’nde tamamladıktan sonra Anadolu Üniversitesi Hukuk Fakültesi’nden mezun oldu. 2026 yılında Bursa Barosu’nda avukatlık mesleğine başladı.",
       "Seymen Hukuk Bürosu’nun kurucu ortağıdır. Çalışmalarında her konuyu kendi koşulları içinde, özenle ele almayı esas alır.",
     ],
   },

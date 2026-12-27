@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { siteAsset } from "@/data/site";
 import Image from "next/image";
 import Link from "next/link";
 import { FaqNav } from "@/components/faq-nav";
@@ -19,7 +20,7 @@ export default function FaqPage() {
     </div></section>
     <section className="about-founder team-contact"><div className="wrap about-founder-inner">
       <div className="about-founder-copy"><p className="eyebrow"><span/>İLETİŞİM</p><h2>Sorunuzun yanıtını bulamadınız mı?</h2><Link href="/iletisim" className="button button-gold">İletişime Geçin →</Link></div>
-      <Image src="/images/lady-justice-reference.png" alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
+      <Image src={siteAsset("/images/lady-justice-reference.png")} alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
     </div></section>
   </>;
 }

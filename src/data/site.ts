@@ -7,6 +7,8 @@ export const navItems = [
   { href: "/iletisim", label: "İletişim" },
 ];
 
+export const siteAsset = (path: string) => `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${path}`;
+
 export const practiceAreas = [
   { slug: "is-hukuku", title: "İş Hukuku", icon: "briefcase", description: "İş ilişkilerinden doğan hukuki süreçlere yönelik değerlendirme ve danışmanlık." },
   { slug: "ticaret-hukuku", title: "Ticaret Hukuku", icon: "chart", description: "Ticari faaliyetler, şirketler ve sözleşmeler hakkında hukuki destek." },

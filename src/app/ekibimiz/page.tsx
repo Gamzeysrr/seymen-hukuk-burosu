@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Scale } from "lucide-react";
-import { founders } from "@/data/site";
+import { founders, siteAsset } from "@/data/site";
 import { PageHero } from "@/components/page-hero";
 
 export const metadata: Metadata = { title: "Ekibimiz", description: "Seymen Hukuk Bürosu kurucu ortakları." };
@@ -36,8 +36,8 @@ export default function TeamPage() {
       <div className="team-grid">{founders.map((person) => {
         const profile = profiles[person.name];
         return <article className="team-card" key={person.slug}>
-          <div className="photo-panel team-photo"><Image src={profile.background} alt="" fill sizes="(max-width: 699px) 100vw, 50vw" style={{ objectPosition: profile.position }}/></div>
-          <div className="team-portrait"><Image src={profile.photo} alt={`${person.name}, avukat cübbesiyle portre fotoğrafı`} width={792} height={1056} sizes="264px"/></div>
+          <div className="photo-panel team-photo"><Image src={siteAsset(profile.background)} alt="" fill sizes="(max-width: 699px) 100vw, 50vw" style={{ objectPosition: profile.position }}/></div>
+          <div className="team-portrait"><Image src={siteAsset(profile.photo)} alt={`${person.name}, avukat cübbesiyle portre fotoğrafı`} width={792} height={1056} sizes="264px"/></div>
           <div className="team-person"><h3>{person.name}</h3><span className="gold-rule"/><small>Kurucu Ortak</small></div>
           <div className="team-bio">{profile.bio.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
         </article>;
@@ -45,7 +45,7 @@ export default function TeamPage() {
     </div></section>
     <section className="about-founder team-contact"><div className="wrap about-founder-inner">
       <div className="about-founder-copy"><p className="eyebrow"><span/>İLETİŞİM</p><h2>Bir konuyu görüşmek ister misiniz?</h2><Link href="/iletisim" className="button button-gold">İletişime Geçin →</Link></div>
-      <Image src="/images/lady-justice-reference.png" alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
+      <Image src={siteAsset("/images/lady-justice-reference.png")} alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
     </div></section>
   </>;
 }

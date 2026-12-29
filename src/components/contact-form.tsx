@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { allowedExtensions, checkFiles } from "@/data/contact-files";
 
@@ -66,6 +67,7 @@ export function ContactForm() {
         {fileError && <p id="contact-files-error" className="form-files-error" role="alert">{fileError}</p>}
       </div>
       <p className="form-note">Dosya eklemeniz zorunlu değildir. Lütfen sağlık bilgisi, kimlik fotokopisi gibi hassas veya gizli belgeleri form üzerinden göndermeyin.</p>
+      <p className="form-legal">Kişisel verilerinizin nasıl işlendiğini <Link href="/kvkk">KVKK Aydınlatma Metni</Link>’nden öğrenebilirsiniz.</p>
       <button className="button button-gold" type="submit" disabled={status === "sending"}>
         {status === "sending" ? "Gönderiliyor…" : "Mesajınızı İletin"} <span aria-hidden="true">→</span>
       </button>

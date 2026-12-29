@@ -6,8 +6,8 @@ function clean(value: unknown, maxLength: number) {
 
 export async function POST(request: Request) {
   const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.RESEND_FROM_EMAIL;
-  if (!apiKey || !from) {
+  const from = process.env.RESEND_FROM_EMAIL || "Seymen Hukuk Bürosu <onboarding@resend.dev>";
+  if (!apiKey) {
     return Response.json({ error: "Email service is not configured." }, { status: 503 });
   }
 

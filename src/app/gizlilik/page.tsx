@@ -24,7 +24,7 @@ export default function PrivacyPage() {
         <p>İletişim sayfamızda büromuzun konumunu göstermek için Google Haritalar kullanılır. Harita yüklendiğinde tarayıcınız Google sunucularına bağlanır; Google, IP adresiniz gibi bilgileri işleyebilir ve çerez kullanabilir. Bu işlemler Google’ın kendi gizlilik politikasına tabidir. Çerezleri tarayıcınızın ayarlarından silebilir veya engelleyebilirsiniz.</p>
 
         <h2>İletişim formu</h2>
-        <p>Formda paylaştığınız ad, e-posta, telefon ve mesaj bilgileri yalnızca talebinizi değerlendirmek ve size dönüş yapmak için kullanılır. Mesajlar, e-posta hizmeti sağlayıcıları aracılığıyla büromuza iletilir. Lütfen form üzerinden hassas veya gizli nitelikte hukuki bilgi paylaşmayın.</p>
+        <p>Formda paylaştığınız ad, e-posta, telefon ve mesaj bilgileri ile eklediğiniz dosyalar yalnızca talebinizi değerlendirmek ve size dönüş yapmak için kullanılır. Mesajlar ve dosyalar, e-posta hizmeti sağlayıcıları aracılığıyla büromuza iletilir. Lütfen form üzerinden hassas veya gizli nitelikte hukuki bilgi paylaşmayın.</p>
         <p>Form göndermek veya bizimle iletişime geçmek, tek başına avukat–müvekkil ilişkisi kurmaz.</p>
 
         <h2>Dış bağlantılar</h2>

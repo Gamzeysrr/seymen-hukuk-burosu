@@ -1,24 +1,44 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState, type ChangeEvent, type FormEvent } from "react";
+import { allowedExtensions, checkFiles } from "@/data/contact-files";
 
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [fileError, setFileError] = useState("");
+
+  function handleFiles(event: ChangeEvent<HTMLInputElement>) {
+    setFileError(checkFiles(Array.from(event.currentTarget.files ?? [])));
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    setStatus("sending");
     const form = event.currentTarget;
-    const values = Object.fromEntries(new FormData(form).entries());
+    const fileInput = form.elements.namedItem("files") as HTMLInputElement;
+    const problem = checkFiles(Array.from(fileInput.files ?? []));
+    setFileError(problem);
+    if (problem) {
+      setStatus("idle");
+      fileInput.focus();
+      return;
+    }
+    setStatus("sending");
 
     try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
-      });
-      setStatus(response.ok ? "sent" : "error");
-      if (response.ok) form.reset();
+      const response = await fetch("/api/contact", { method: "POST", body: new FormData(form) });
+      if (response.ok) {
+        setStatus("sent");
+        form.reset();
+        return;
+      }
+      const result = await response.json().catch(() => null);
+      if (result?.field === "files") {
+        setFileError(result.error);
+        setStatus("idle");
+        fileInput.focus();
+      } else {
+        setStatus("error");
+      }
     } catch {
       setStatus("error");
     }
@@ -30,7 +50,22 @@ export function ContactForm() {
       <label>E-posta<input name="email" type="email" autoComplete="email" required maxLength={254} placeholder="E-posta adresiniz" /></label>
       <label>Telefon<input name="phone" type="tel" autoComplete="tel" maxLength={40} placeholder="Telefon numaranız" /></label>
       <label>Mesaj<textarea name="message" required maxLength={5000} rows={5} placeholder="Mesajınızı yazın" /></label>
-      <p className="form-note">Lütfen form üzerinden hassas veya gizli nitelikte hukuki bilgi paylaşmayın.</p>
+      <div className="form-files">
+        <label htmlFor="contact-files">Dosya ekle (isteğe bağlı)</label>
+        <input
+          id="contact-files"
+          name="files"
+          type="file"
+          multiple
+          accept={allowedExtensions.map((extension) => `.${extension}`).join(",")}
+          onChange={handleFiles}
+          aria-invalid={fileError ? true : undefined}
+          aria-describedby={fileError ? "contact-files-help contact-files-error" : "contact-files-help"}
+        />
+        <p id="contact-files-help" className="form-files-help">PDF, Word, JPG veya PNG. En fazla 3 dosya, toplam 4 MB.</p>
+        {fileError && <p id="contact-files-error" className="form-files-error" role="alert">{fileError}</p>}
+      </div>
+      <p className="form-note">Dosya eklemeniz zorunlu değildir. Lütfen sağlık bilgisi, kimlik fotokopisi gibi hassas veya gizli belgeleri form üzerinden göndermeyin.</p>
       <button className="button button-gold" type="submit" disabled={status === "sending"}>
         {status === "sending" ? "Gönderiliyor…" : "Mesajınızı İletin"} <span aria-hidden="true">→</span>
       </button>

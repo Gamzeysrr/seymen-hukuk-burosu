@@ -1,7 +1,4 @@
-const recipients = [
-  "av.beyzanurseymen@gmail.com",
-  "av.fatmanurseymen@gmail.com",
-];
+const recipients = ["seymennhukuk@gmail.com"];
 
 function clean(value: unknown, maxLength: number) {
   return typeof value === "string" ? value.trim().slice(0, maxLength) : "";

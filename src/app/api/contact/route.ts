@@ -5,7 +5,8 @@ function clean(value: unknown, maxLength: number) {
 }
 
 export async function POST(request: Request) {
-  const apiKey = process.env.RESEND_API_KEY;
+  // Keep only the key itself if extra text was pasted along with it.
+  const apiKey = process.env.RESEND_API_KEY?.trim().split(/\s+/)[0];
   const from = process.env.RESEND_FROM_EMAIL || "Seymen Hukuk Bürosu <onboarding@resend.dev>";
   if (!apiKey) {
     return Response.json({ error: "Email service is not configured." }, { status: 503 });
@@ -26,7 +27,9 @@ export async function POST(request: Request) {
     return Response.json({ error: "Please check the required fields." }, { status: 400 });
   }
 
-  const resendResponse = await fetch("https://api.resend.com/emails", {
+  let resendResponse: Response;
+  try {
+    resendResponse = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
       Authorization: `Bearer ${apiKey}`,
@@ -40,6 +43,11 @@ export async function POST(request: Request) {
       text: `Ad Soyad: ${name}\nE-posta: ${email}\nTelefon: ${phone || "Belirtilmedi"}\n\nMesaj:\n${message}`,
     }),
   });
+  } catch {
+    // Do not log the error: it can contain the API key.
+    console.error("Contact form email request failed");
+    return Response.json({ error: "Email could not be sent." }, { status: 502 });
+  }
 
   if (!resendResponse.ok) {
     console.error("Resend rejected contact form email", resendResponse.status);

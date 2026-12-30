@@ -35,7 +35,7 @@ function toBase64(data: Uint8Array) {
 export async function handleContact(request: Request, env: ContactEnv) {
   // Keep only the key itself if extra text was pasted along with it.
   const apiKey = env.RESEND_API_KEY?.trim().split(/\s+/)[0];
-  const from = env.RESEND_FROM_EMAIL || "Seymen Hukuk Bürosu <onboarding@resend.dev>";
+  const from = env.RESEND_FROM_EMAIL || "Seymen Hukuk Bürosu <iletisim@seymenhukuk.com>";
   if (!apiKey) {
     return Response.json({ error: "Email service is not configured." }, { status: 503 });
   }

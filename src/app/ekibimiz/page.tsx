@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Ekibimiz", description: "Seymen Huku
 const profiles: Record<string, { photo: string; background: string; position: string; bio: string[] }> = {
   "Beyza Nur Seymen": {
     photo: "/images/beyza-nur-seymen.webp",
-    background: "/images/colonnade-interior.png",
+    background: "/images/colonnade-interior.webp",
     position: "50% 42%",
     bio: [
       "Lise öğrenimini Hazım Kulak Anadolu Lisesi’nde tamamladıktan sonra Anadolu Üniversitesi Hukuk Fakültesi’nden mezun oldu. 2026 yılında Bursa Barosu’nda avukatlık mesleğine başladı.",
@@ -19,7 +19,7 @@ const profiles: Record<string, { photo: string; background: string; position: st
   },
   "Fatma Nur Seymen": {
     photo: "/images/fatma-nur-seymen.webp",
-    background: "/images/courthouse-hero.png",
+    background: "/images/courthouse-hero.webp",
     position: "82% 30%",
     bio: [
       "Çukurova Üniversitesi Hukuk Fakültesi’nden 2019 yılında mezun oldu. Avukatlık stajını tamamlamasının ardından 2021 yılında ruhsatını alarak avukatlık mesleğine başladı.",
@@ -45,7 +45,7 @@ export default function TeamPage() {
     </div></section>
     <section className="about-founder team-contact"><div className="wrap about-founder-inner">
       <div className="about-founder-copy"><p className="eyebrow"><span/>İLETİŞİM</p><h2>Bir konuyu görüşmek ister misiniz?</h2><Link href="/iletisim" className="button button-gold">İletişime Geçin →</Link></div>
-      <Image src={siteAsset("/images/lady-justice-reference.png")} alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
+      <Image src={siteAsset("/images/lady-justice-reference.webp")} alt="Bronz Adalet heykeli, elinde terazi ve kılıç" width={930} height={1691} sizes="(max-width: 699px) 100vw, 38vw"/>
     </div></section>
   </>;
 }

@@ -11,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="tr"><body style={{ "--office-image": `url("${siteAsset("/images/office-reference.png")}")`, "--colonnade-image": `url("${siteAsset("/images/colonnade-interior.png")}")`, "--founders-image": `url("${siteAsset("/images/founders-courthouse-bg.png")}")`, "--justice-image": `url("${siteAsset("/images/lady-justice.png")}")` } as React.CSSProperties}><SiteHeader /><main>{children}</main><SiteFooter /></body></html>;
+  return <html lang="tr"><body style={{ "--office-image": `url("${siteAsset("/images/office-reference.webp")}")`, "--colonnade-image": `url("${siteAsset("/images/colonnade-interior.webp")}")`, "--founders-image": `url("${siteAsset("/images/founders-courthouse-bg.webp")}")`, "--justice-image": `url("${siteAsset("/images/lady-justice.webp")}")` } as React.CSSProperties}><SiteHeader /><main>{children}</main><SiteFooter /></body></html>;
 }

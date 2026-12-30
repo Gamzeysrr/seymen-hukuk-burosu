@@ -15,7 +15,7 @@ export default function PrivacyPage() {
         <p>Bu sayfa, internet sitemizi kullanırken gizliliğinizin nasıl korunduğunu açıklar. Kişisel verilerinizin işlenmesine ve haklarınıza ilişkin ayrıntılar <Link href="/kvkk">KVKK Aydınlatma Metni</Link>’nde yer alır.</p>
 
         <h2>Siteyi ziyaret ettiğinizde</h2>
-        <p>Siteyi üye olmadan ve bilgi vermeden gezebilirsiniz. Sitenin güvenli biçimde sunulması için barındırma hizmeti sağlayıcımız Vercel, IP adresi, tarayıcı bilgisi ve erişim zamanı gibi teknik kayıtları işleyebilir.</p>
+        <p>Siteyi üye olmadan ve bilgi vermeden gezebilirsiniz. Sitenin güvenli biçimde sunulması için barındırma hizmeti sağlayıcımız Cloudflare, IP adresi, tarayıcı bilgisi ve erişim zamanı gibi teknik kayıtları işleyebilir.</p>
 
         <h2>Çerezler</h2>
         <p>Sitemiz kendi çerezini kullanmaz; ziyaretçi ölçümü, reklam veya sosyal medya takip aracı içermez. İleride böyle bir araç eklenirse bu sayfa önceden güncellenir ve gerekli hâllerde onayınız istenir.</p>

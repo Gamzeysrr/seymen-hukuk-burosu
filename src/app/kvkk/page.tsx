@@ -24,7 +24,7 @@ export default function KvkkPage() {
         <p>Form verileri ve teknik kayıtlar otomatik yollarla, telefonla verdiğiniz bilgiler sizin aktarmanızla toplanır.</p>
 
         <h2>Kimlere aktarıyoruz?</h2>
-        <p>Verileriniz, sitenin yayınlanması ve mesajların iletilmesi için barındırma ve e-posta hizmeti sağlayıcılarına (Vercel, Resend ve Google), hukuki yükümlülük hâlinde ise yetkili kurumlara aktarılabilir. Hizmet sağlayıcıların sunucuları yurt dışında bulunabilir.</p>
+        <p>Verileriniz, sitenin yayınlanması ve mesajların iletilmesi için barındırma ve e-posta hizmeti sağlayıcılarına (Cloudflare, Resend ve Google), hukuki yükümlülük hâlinde ise yetkili kurumlara aktarılabilir. Hizmet sağlayıcıların sunucuları yurt dışında bulunabilir.</p>
 
         <h2>Haklarınız</h2>
         <p>Kanun’un 11. maddesi uyarınca verilerinizin işlenip işlenmediğini, işlenme amacını ve kimlere aktarıldığını öğrenebilir; düzeltilmesini, silinmesini ve bu işlemlerin aktarılan kişilere bildirilmesini isteyebilirsiniz. Ayrıca yalnızca otomatik analizle aleyhinize çıkan sonuçlara itiraz edebilir, kanuna aykırı işleme nedeniyle uğradığınız zararın giderilmesini talep edebilirsiniz.</p>

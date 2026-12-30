@@ -19,7 +19,7 @@ export function SiteHeader() {
       <div className="header-inner wrap">
         <nav className="desktop-nav nav-left" aria-label="Ana navigasyon">{navItems.slice(0,3).map((item)=><Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined}>{item.label}</Link>)}</nav>
         <Link href="/" className="brand" aria-label="Seymen Hukuk Bürosu ana sayfa" onClick={() => setOpen(false)}>
-          <Image src={siteAsset("/images/seymen-hukuk-logo-transparent.png")} alt="Seymen Hukuk Bürosu" width={236} height={165} priority />
+          <Image src={siteAsset("/images/seymen-hukuk-logo-transparent.webp")} alt="Seymen Hukuk Bürosu" width={236} height={165} priority />
         </Link>
         <nav className="desktop-nav nav-right" aria-label="Diğer sayfalar">{navItems.slice(3).map((item)=><Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined}>{item.label}</Link>)}</nav>
         <button className="menu-toggle" aria-label={open ? "Menüyü kapat" : "Menüyü aç"} aria-expanded={open} onClick={() => setOpen(!open)}>

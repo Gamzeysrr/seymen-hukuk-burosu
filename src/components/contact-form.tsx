@@ -49,7 +49,7 @@ export function ContactForm() {
     <form className="contact-form" onSubmit={handleSubmit}>
       <label>Ad Soyad<input name="name" autoComplete="name" required maxLength={120} placeholder="Adınız ve soyadınız" /></label>
       <label>E-posta<input name="email" type="email" autoComplete="email" required maxLength={254} placeholder="E-posta adresiniz" /></label>
-      <label>Telefon<input name="phone" type="tel" autoComplete="tel" maxLength={40} placeholder="Telefon numaranız" /></label>
+      <label>Telefon (isteğe bağlı)<input name="phone" type="tel" autoComplete="tel" maxLength={40} placeholder="Telefon numaranız" /></label>
       <label>Mesaj<textarea name="message" required maxLength={5000} rows={5} placeholder="Mesajınızı yazın" /></label>
       <div className="form-files">
         <label htmlFor="contact-files">Dosya ekle (isteğe bağlı)</label>

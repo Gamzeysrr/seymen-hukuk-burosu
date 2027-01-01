@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { PhoneCall } from "lucide-react";
+import { Mail, PhoneCall } from "lucide-react";
 import { ContactForm } from "@/components/contact-form";
 import { SectionTitle } from "@/components/section-title";
 import { PageHero } from "@/components/page-hero";
@@ -22,6 +22,10 @@ const contactDetails: [string, ReactNode][] = [
       <br />
       <a className="phone-link" href="tel:+905064373596"><PhoneCall size={14} aria-hidden="true" />0506 437 35 96</a>
     </>,
+  ],
+  [
+    "E-posta",
+    <a className="phone-link" href="mailto:seymennhukuk@gmail.com" key="email"><Mail size={14} aria-hidden="true" />seymennhukuk@gmail.com</a>,
   ],
   ["Çalışma Saatleri", "Hafta içi 09.00–18.00"],
 ];
